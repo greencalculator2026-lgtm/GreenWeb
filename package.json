@@ -1,0 +1,26 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "verify:operations-contract": "node scripts/verify-operations-contract.mjs",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/image": "^1.11.0",
+    "bootstrap": "^5.3.6",
+    "lucide-vue-next": "^0.511.0",
+    "nuxt-security": "^2.5.0",
+    "vue": "^3.5.14",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "nuxt": "^3.19.3",
+    "nuxt-gtag": "^4.1.0",
+    "sass": "^1.89.0"
+  }
+}
